@@ -26,6 +26,13 @@ Se realice el login del cliente:
 
 
 
+Escoge el archivo y luego lo envia, en el combo box se van a cargar los archivos que ya se han subido al server si se desea traer un archivo al cliente nada mas se selecciona en el combo y se le da al botón de traer archivo.
+
+
+![](https://github.com/LuisBrenes1703/ProyectoRedesCliente/blob/master/EnviarArchivos.png)
+
+
+
 
 Construido con el id Neat Beans en lenguaje de programación java, se utilizo la libreria jdom al igual que los servidores de la base de datos de mysql que nos brinda la Universidad de Costa Rica.
 
