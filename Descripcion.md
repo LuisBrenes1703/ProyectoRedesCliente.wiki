@@ -1,1 +1,0 @@
-Esta parte del proyecto es la que se encarga de solicitar y recibir archivos que se le solicitan al servidor FTP, esto mediante el uso de sockets para realizar este proyecto se utilizaron librerias como jdom, ademas de tener que hacer lectura y escritura de archivos de cualquier tipo.
