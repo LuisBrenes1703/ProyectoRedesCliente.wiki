@@ -20,6 +20,8 @@ Se carga la opción que se deseea hacer en este caso se escoge la de cargar juga
 
 
 Se realice el login del cliente: 
+
+
 ![](https://github.com/LuisBrenes1703/ProyectoRedesCliente/blob/master/Login.png)
 
 
